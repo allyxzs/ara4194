@@ -1,0 +1,10 @@
+#!/bin/sh
+# Launcher: builds the Crystal binary on first use (stdlib only, offline).
+set -e
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/bin/ara4194-bin"
+CRYSTAL=$(command -v crystal || echo "$HOME/crystal-1.22.3/bin/crystal")
+if [ ! -x "$BIN" ] || [ "$ROOT/src/ara4194.cr" -nt "$BIN" ]; then
+  "$CRYSTAL" build "$ROOT/src/main.cr" -o "$BIN"
+fi
+exec "$BIN" "$@"
