@@ -1,0 +1,13 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: crystal-lang/install-crystal@v1
+      - run: crystal tool format --check src spec
+      - run: crystal spec
+      - run: crystal build src/main.cr -o /tmp/ara4194-bin
+      - run: /tmp/ara4194-bin demo
+      - run: /tmp/ara4194-bin grafico /tmp/grafico.svg && diff assets/grafico.svg /tmp/grafico.svg
