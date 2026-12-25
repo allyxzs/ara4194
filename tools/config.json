@@ -1,0 +1,33 @@
+{
+ "n": 4194,
+ "name": "Pet Emergencies Guide",
+ "function": "Interactive guide to pet emergencies with educational guidance, myths vs facts and FAQs",
+ "palette": "#f87171",
+ "layout": "dial",
+ "port": 41940,
+ "defaults": [
+  12.0,
+  9.0,
+  2.0,
+  4.0
+ ],
+ "result": [
+  3.0,
+  0.75,
+  12.0,
+  75.0
+ ],
+ "inputs": [
+  "Guide topics",
+  "Topics read",
+  "Topics per week",
+  "Weeks of reading"
+ ],
+ "outputs": [
+  "Topics remaining",
+  "Needed per week",
+  "Projected topics read",
+  "Read so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"34\" width=\"80\" height=\"62\" rx=\"14\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"8\"/><path d=\"M60 48 v34 M43 65 h34\" stroke=\"#f87171\" stroke-width=\"10\" stroke-linecap=\"round\"/></svg>"
+}
