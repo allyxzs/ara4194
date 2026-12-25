@@ -1,0 +1,6 @@
+*.cr linguist-language=Crystal
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+tools/** linguist-vendored
+assets/** linguist-vendored

@@ -1,0 +1,10 @@
+name: ara4194
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Emergencies Guide — Interactive guide to pet emergencies with educational guidance, myths vs facts and FAQs (ARA 4194, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4194:
+    main: src/main.cr
